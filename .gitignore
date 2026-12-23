@@ -1,0 +1,28 @@
+# CMake build output
+/build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+install_manifest.txt
+compile_commands.json
+
+# Generated build files
+*_autogen/
+*.moc
+moc_*.cpp
+ui_*.h
+
+# Compiled binaries and object files
+*.o
+*.obj
+*.a
+*.so
+*.dll
+*.exe
+SportsHallBooking
+
+# IDE-local files
+.vscode/*.log
+*.user
+*.user.*
